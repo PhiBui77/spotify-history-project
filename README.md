@@ -15,11 +15,6 @@ I started with one file from 2009. Before importing the whole export, I wanted t
 
 The file contained **77 listening events**, with **no invalid timestamps and no exact duplicates**. Two events had zero milliseconds played. I kept them as recorded and treated listening duration separately when analyzing the data.
 
-```python
-distinct = {json.dumps(row, sort_keys=True) for row in records}
-print("Exact duplicate records:", len(records) - len(distinct))
-```
-
 The first line represents each record as JSON with its fields in a consistent order, then keeps one copy of each distinct record. The second line subtracts the number of distinct records from the original count to see how many were repeated.
 
 [Full Python inspection script](inspect_history.py)
@@ -30,11 +25,6 @@ Once the pilot made sense, I applied the same preparation to the original full e
 
 The original full export contained 549,240 events across 52 files. The prepared files had the same total.
 I also downloaded updated data into my dataset after the original download and load. The total events ended in 556 870 events.
-
-```python
-clean_row = {field: value for field, value in row.items() if field != "ip_addr"}
-clean_row["source_file"] = raw_path.name
-```
 
 The first line copies every field except `ip_addr`. The second adds the filename to the copy so I can reconcile counts by source later.
 
