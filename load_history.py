@@ -80,7 +80,7 @@ existing_files_skipped = 0
 
 # Activity 7: Ask for the password and connect to the Spotify MySQL database.
 try:
-    database_password = getpass("Enter your MySQL password: ")
+    database_password = getpass("Enter MySQL password: ")
 
     connection = mysql.connector.connect(
         host="localhost",
