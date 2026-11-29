@@ -48,6 +48,6 @@ Checking by file gave me a way to narrow down where a mismatch came from if the 
 
 No missmatches were found. The total in database matched the Python Total. 
 
-[Full Python loading script](load_history.py) · [SQL validation checks](sql/03_validate_load.sql)
+[Full Python loading script](load_history.py) · [SQL validation checks](03_validate_load.sql)
 
 The resulting model fed **My Listening Journey**, a Power BI dashboard that lets me explore the songs and artists that defined each chapter of my life. The export and credentials stay local.
