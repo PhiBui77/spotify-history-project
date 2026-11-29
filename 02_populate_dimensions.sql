@@ -1,18 +1,3 @@
-USE spotify_history_demo;
-
--- Source: Table design.mysql-notebook.
--- Initial build: run Activities 1-3 after loading the first full export,
--- then run Activities 7-8. The first three inserts expect empty dimensions.
--- Later exports: after appending new events, run Activities 4-8.
--- Run only the activities for your stage when using the SQL editor.
--- The incremental date insert assumes the existing calendar is continuous
--- and the new export does not contain dates before its current start.
-
--- Date activities use MySQL's named time-zone tables. Check this first:
--- SELECT CONVERT_TZ('2024-07-01 12:00:00', 'UTC', 'Europe/Helsinki');
--- The expected result is 2024-07-01 15:00:00.
-SET SESSION cte_max_recursion_depth = 7000;
-SET SESSION lc_time_names = 'en_US';
 
 -- Activity 1: Populate dim_track with the latest metadata per track URI.
 INSERT INTO dim_track (
