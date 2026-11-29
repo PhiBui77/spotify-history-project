@@ -3,7 +3,7 @@
 Purpose for this project was to practice Python, SQL and Power BI. The data comes from Spotify itself. Below is the technical description of the project. From inspecting and preparing using Python, to loading and designing the star schema in a mysql database to data vizualisation in Power BI.
 
 Tools Used:
- - Python - inspected and prepared the Spotify JSON files and loaded them into MySQL.
+ - Python — inspected and prepared the Spotify JSON files and loaded them into MySQL.
  - MySQL — stored the listening data and supported SQL validation and data modeling.
  - Power BI — built the interactive listening dashboard.
  - VS Code — my editor for working with Python and SQL.
