@@ -26,8 +26,6 @@ Once the pilot made sense, I applied the same preparation to the original full e
 The original full export contained 549,240 events across 52 files. The prepared files had the same total.
 I also downloaded updated data into my dataset after the original download and load. The total events ended in 556 870 events.
 
-The first line copies every field except `ip_addr`. The second adds the filename to the copy so I can reconcile counts by source later.
-
 [Full Python preparation script](prepare_all_history.py)
 
 ## 3. Designing the MySQL database
