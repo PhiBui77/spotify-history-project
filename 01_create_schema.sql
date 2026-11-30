@@ -30,7 +30,7 @@ CREATE TABLE streaming_history (
 );
 
 -- Activity 2: Store one row per Spotify track URI.
-CREATE TABLE IF NOT EXISTS dim_track (
+CREATE TABLE dim_track (
     track_key INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     spotify_track_uri VARCHAR(255) UNIQUE NOT NULL,
     track_name VARCHAR(500) NOT NULL,
