@@ -15,8 +15,6 @@ I started with one file from 2009. Before importing the whole export, I wanted t
 
 The file contained **77 listening events**, with **no invalid timestamps and no exact duplicates**. Two events had zero milliseconds played. I kept them as recorded and treated listening duration separately when analyzing the data.
 
-The first line represents each record as JSON with its fields in a consistent order, then keeps one copy of each distinct record. The second line subtracts the number of distinct records from the original count to see how many were repeated.
-
 [Full Python inspection script](inspect_history.py)
 
 ## 2. Preparing the pilot and the full export
